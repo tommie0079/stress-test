@@ -1,4 +1,3 @@
-``
 version: '3'
 
 services:
@@ -18,4 +17,3 @@ services:
     command: -f /mnt/locust/locustfile.py --worker --master-host master
     depends_on:
       - master
-``
